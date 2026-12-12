@@ -81,7 +81,7 @@
     box-shadow: 0 14px 34px rgba(0,0,0,0.45), 0 0 0 10px rgba(255,194,122,0.18);
     background: #5b2412;
   }
-  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; }
   .pot figcaption { margin-top: 10px; font-size: 0.72rem; opacity: 0.75; }
   .pot figcaption a { color: #fff; }
   @media (max-width: 420px) { .photo { width: 220px; height: 220px; } }
@@ -257,12 +257,11 @@
 
     <figure class="pot" id="potPhoto">
       <div class="photo">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Pot_of_Chili.jpg/640px-Pot_of_Chili.jpg"
-             alt="A pot of beef and bean chili"
+        <img src="images/chilli-bowl.jpg"
+             alt="A bowl of beef and bean chilli topped with sour cream, shredded cheese and green onions"
              width="260" height="260" loading="eager"
              onerror="document.getElementById('potPhoto').classList.add('no-photo')">
       </div>
-      <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Pot_of_Chili.jpg" target="_blank" rel="noopener">Pot of Chili</a>, Wikimedia Commons</figcaption>
       <svg class="fallback" viewBox="0 0 240 210" aria-hidden="true">
         <g class="steam" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-opacity="0.75">
           <path d="M80 70 C 70 55, 90 45, 80 30"/>
