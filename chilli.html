@@ -70,8 +70,21 @@
   .heat { margin-top: 16px; font-size: 0.9rem; display: flex; align-items: center; gap: 8px; }
   .heat svg { width: 30px; height: 14px; }
   .heat .off { opacity: 0.3; }
-  .pot { flex: 0 0 240px; position: relative; z-index: 2; }
+  .pot { flex: 0 0 260px; position: relative; z-index: 2; margin: 0; text-align: center; }
   .pot svg { width: 240px; height: auto; display: block; }
+  .pot .fallback { display: none; }
+  .pot.no-photo .fallback { display: block; }
+  .pot.no-photo .photo, .pot.no-photo figcaption { display: none; }
+  .photo {
+    width: 260px; height: 260px; border-radius: 50%; overflow: hidden;
+    border: 6px solid rgba(255,255,255,0.9);
+    box-shadow: 0 14px 34px rgba(0,0,0,0.45), 0 0 0 10px rgba(255,194,122,0.18);
+    background: #5b2412;
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pot figcaption { margin-top: 10px; font-size: 0.72rem; opacity: 0.75; }
+  .pot figcaption a { color: #fff; }
+  @media (max-width: 420px) { .photo { width: 220px; height: 220px; } }
   .steam path { animation: rise 3.2s ease-in-out infinite; opacity: 0; }
   .steam path:nth-child(2) { animation-delay: 1s; }
   .steam path:nth-child(3) { animation-delay: 2s; }
@@ -242,8 +255,15 @@
       </div>
     </div>
 
-    <div class="pot" aria-hidden="true">
-      <svg viewBox="0 0 240 210">
+    <figure class="pot" id="potPhoto">
+      <div class="photo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Pot_of_Chili.jpg/640px-Pot_of_Chili.jpg"
+             alt="A pot of beef and bean chili"
+             width="260" height="260" loading="eager"
+             onerror="document.getElementById('potPhoto').classList.add('no-photo')">
+      </div>
+      <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Pot_of_Chili.jpg" target="_blank" rel="noopener">Pot of Chili</a>, Wikimedia Commons</figcaption>
+      <svg class="fallback" viewBox="0 0 240 210" aria-hidden="true">
         <g class="steam" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-opacity="0.75">
           <path d="M80 70 C 70 55, 90 45, 80 30"/>
           <path d="M120 66 C 110 50, 130 40, 120 22"/>
@@ -267,7 +287,7 @@
         <!-- garnish pepper -->
         <svg x="60" y="150" width="120" height="50"><use href="#pepper"/></svg>
       </svg>
-    </div>
+    </figure>
   </div>
 
   <svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 C 200 40, 400 0, 600 20 C 800 40, 1000 0, 1200 20 L 1200 40 L 0 40 Z" fill="#fdf7ef"/></svg>
