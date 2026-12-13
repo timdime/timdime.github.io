@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golf bay build plan</title>
+<meta name="claude:search" content="A build plan for a home golf simulator in a small room bump-out with a sloped ceiling. It lists problems with the original layout, then gives a corrected plan with side and top-down diagrams, projector placement math, ceiling baffle clearances, curtain, lighting, launch monitor and electrical specs, and a build order checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--mute:light-dark(#4a5a70,#9fb0c6);--sky:#4fb3e8;--band:light-dark(#4fb3e8,#123552);--bandink:light-dark(#0b1726,#ffffff);--acc:#ff7a1a;--line:light-dark(#d8e2ec,#25384f);--soft:light-dark(#f2f7fb,#112238);--turf:light-dark(#3d8b4a,#5fae6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px);margin-top:.2em}h3{font-size:20px;margin-top:1.2em}
+p,li{max-width:70ch}a{color:inherit}
+section{padding:48px 16px;border-top:1px solid var(--line)}.w{max-width:1240px;margin:0 auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;background:var(--soft)}
+.note{font-size:14px;color:var(--mute)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+svg text{font-family:Inter,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+
+<style>
+.hero{background:var(--band);color:var(--bandink);padding:40px 16px 32px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px;align-items:center}
+.hero p{font-size:18px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-top:20px}
+.figs b{display:block;font:700 30px/1 Outfit,sans-serif}.figs span{font-size:14px}
+.hero .verdict{background:var(--acc);color:#10223a;padding:12px 14px;font-weight:600;border-radius:4px}
+.elev{background:var(--bg);color:var(--ink);border-radius:6px;padding:8px}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+nav.scroll{display:flex;gap:18px;white-space:nowrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15px;background:var(--bg)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+</style>
+<header class="hero"><div class="w">
+<div>
+<h1>Golf bay plan: move the projector off the shelf, and the rest fits</h1>
+<p>The bump-out works as a golf bay if the projector hangs from the ceiling about 21&Prime; into the room, not on the old-wall shelf. The screen should be 4:3 (10&prime; &times; 7.5&prime;), and the ball should sit about 20&Prime; outside the opening.</p>
+<p class="verdict">The shelf can't hold the projector: from there its fixed lens throws an image about 185&Prime; wide and 104&Prime; tall, bigger than the 138&Prime; &times; 103&Prime; back wall.</p>
+<div class="figs">
+<div><b>138&Prime;</b><span>room width (11.5&prime;)</span></div>
+<div><b>112&Prime;</b><span>bay depth, old wall to back wall</span></div>
+<div><b>106&Prime;</b><span>ceiling height at the screen</span></div>
+<div><b>15.5&deg;</b><span>ceiling slope (134&Prime; &rarr; 103&Prime;)</span></div>
+</div>
+</div>
+<div class="elev">
+<svg viewBox="0 0 800 610" role="img" aria-label="Side view of the bay showing ceiling slope, projector, beam, screen, baffles, light and golfer" style="width:100%;height:auto;display:block">
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="var(--mute)" stroke-width="2"/></pattern></defs>
+<!-- beam -->
+<polygon points="384,122 700,180 700,540" fill="#4fb3e8" opacity=".22"/>
+<line x1="384" y1="122" x2="700" y2="180" stroke="#4fb3e8" stroke-width="2"/>
+<line x1="384" y1="122" x2="700" y2="540" stroke="#4fb3e8" stroke-width="2"/>
+<!-- floor, walls, ceiling -->
+<line x1="40" y1="580" x2="760" y2="580" stroke="var(--ink)" stroke-width="3"/>
+<line x1="748" y1="168" x2="748" y2="580" stroke="var(--ink)" stroke-width="4"/>
+<line x1="300" y1="44" x2="748" y2="168" stroke="var(--ink)" stroke-width="4"/>
+<rect x="276" y="44" width="24" height="88" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2"/>
+<line x1="60" y1="148" x2="276" y2="148" stroke="var(--mute)" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="64" y="170" font-size="15" fill="var(--mute)">main-room ceiling: measure</text>
+<!-- header label -->
+<text x="200" y="128" font-size="15" fill="var(--ink)" text-anchor="end">header 112&Prime;</text>
+<line x1="204" y1="132" x2="276" y2="132" stroke="var(--ink)" stroke-width="1.5"/>
+<!-- heights -->
+<text x="306" y="36" font-size="16" fill="var(--ink)">134&Prime;</text>
+<text x="754" y="162" font-size="16" fill="var(--ink)">103&Prime;</text>
+<!-- screen -->
+<line x1="700" y1="176" x2="700" y2="572" stroke="var(--ink)" stroke-width="3"/>
+<line x1="700" y1="180" x2="700" y2="540" stroke="#ff7a1a" stroke-width="6"/>
+<text x="690" y="370" font-size="15" fill="var(--ink)" text-anchor="end">screen</text>
+<text x="690" y="388" font-size="15" fill="var(--ink)" text-anchor="end">10&prime; &times; 7.5&prime;</text>
+<text x="724" y="600" font-size="14" fill="var(--mute)" text-anchor="middle">12&Prime; gap</text>
+<!-- baffles -->
+<g stroke="var(--turf)" stroke-width="5" stroke-linecap="round">
+<line x1="316" y1="49" x2="316" y2="140"/><line x1="332" y1="53" x2="332" y2="140"/>
+<line x1="480" y1="94" x2="480" y2="128"/><line x1="600" y1="127" x2="600" y2="156"/>
+<line x1="688" y1="152" x2="700" y2="176"/>
+</g>
+<text x="480" y="84" font-size="15" fill="var(--turf)" text-anchor="middle">baffles</text>
+<!-- projector -->
+<line x1="360" y1="61" x2="360" y2="113" stroke="var(--ink)" stroke-width="3"/>
+<rect x="339" y="113" width="45" height="18" rx="3" fill="var(--ink)"/>
+<circle cx="384" cy="122" r="5" fill="#ff7a1a"/>
+<text x="392" y="112" font-size="15" fill="var(--ink)">projector, lens 114&Prime; high</text>
+<!-- shelf + pinspot -->
+<rect x="300" y="104" width="34" height="5" fill="var(--ink)"/>
+<rect x="306" y="109" width="12" height="9" fill="#ff7a1a"/>
+<polygon points="312,118 200,580 244,580" fill="#ff7a1a" opacity=".14"/>
+<text x="250" y="96" font-size="14" fill="var(--ink)" text-anchor="end">shelf + pinspot</text>
+<!-- golfer (out of plane) -->
+<g stroke="var(--mute)" stroke-width="4" fill="none" stroke-linecap="round">
+<circle cx="214" cy="318" r="14"/><line x1="214" y1="332" x2="214" y2="420"/><line x1="214" y1="420" x2="200" y2="578"/><line x1="214" y1="420" x2="230" y2="578"/>
+</g>
+<path d="M 60 223 A 212 212 0 0 1 420 284" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="120" y="196" font-size="14" fill="var(--mute)">club arc: test yours</text>
+<circle cx="222" cy="576" r="4" fill="var(--ink)"/>
+<!-- dimensions -->
+<line x1="384" y1="596" x2="700" y2="596" stroke="var(--ink)" stroke-width="1.5"/>
+<text x="542" y="592" font-size="15" fill="var(--ink)" text-anchor="middle">throw 79&Prime;</text>
+<line x1="222" y1="560" x2="700" y2="560" stroke="var(--mute)" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="400" y="554" font-size="15" fill="var(--mute)" text-anchor="middle">ball to screen 10&prime;</text>
+<text x="290" y="600" font-size="14" fill="var(--mute)" text-anchor="middle">old wall</text>
+</svg>
+<p class="note" style="margin:4px 8px">Side view, drawn to scale (1 px = &frac14;&Prime;). The golfer is drawn to the side of the ball, out of the plane of the drawing.</p>
+</div>
+</div></header>
+
+<nav class="scroll" aria-label="Sections"><a href="#issues">Issues</a><a href="#layout">Layout</a><a href="#projector">Projector</a><a href="#screen">Screen</a><a href="#baffles">Baffles</a><a href="#curtains">Curtains</a><a href="#lighting">Lighting</a><a href="#monitor">Launch monitor</a><a href="#power">Power &amp; PC</a><a href="#build">Build order</a><a href="#measure">To measure</a><a href="#sources">Sources</a></nav>
+
+<style>
+.issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:20px}
+.issue{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:var(--soft)}
+.issue h3{margin:0 0 6px;font-size:18px}.issue p{margin:0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:3px;margin-bottom:6px}
+.t1{background:#ff7a1a;color:#10223a}.t2{background:#4fb3e8;color:#0b1726}.t3{background:var(--line);color:var(--ink)}
+</style>
+<section id="issues"><div class="w">
+<h2>Problems with the original plan</h2>
+<p>Each item below gets fixed later in this plan. <b>Must fix</b> means the setup won't work as described. <b>Should fix</b> means a safety or quality problem. <b>Check</b> means it depends on something still unknown.</p>
+<div class="issues">
+<div class="issue"><span class="tag t1">Must fix</span><h3>Projector on the old-wall shelf</h3><p>The GT2300HDR has a fixed 0.496:1 lens with no zoom and no lens shift. From the shelf, the lens is about 92&Prime; from the screen, so the image is roughly 185&Prime; &times; 104&Prime; (16:9). Even cropped to 4:3 it's 139&Prime; wide, wider than the room. Fix: hang it from the ceiling about 21&Prime; into the bay.</p></div>
+<div class="issue"><span class="tag t1">Must fix</span><h3>The room is too shallow to hit from inside it</h3><p>The bay is 112&Prime; deep. Once the screen sits 12&Prime; off the back wall, only 100&Prime; is left. Golf sims want the ball 8&ndash;10&prime; from the screen, plus room to stand and swing. The ball and golfer have to be just outside the opening, in the main room.</p></div>
+<div class="issue"><span class="tag t1">Must fix</span><h3>Beam offset sets the projector height</h3><p>A 116% offset with no lens shift means the top of the picture lands about 14&Prime; below the lens. To fill a screen that tops out at 100&Prime;, the lens has to be at about 114&Prime;. That only works if the projector is on a drop mount in the bay.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>Baffles vs. the projector beam</h3><p>Between the projector and the screen, the beam passes only 6&ndash;13&Prime; below the sloped ceiling. Full-depth baffles there would cut off the top of the picture. Hang deep baffles behind the projector and only shallow ones in front of it.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>A perimeter "C" wire protects the wrong spots</h3><p>If the C-shaped wire runs around the three walls, the baffles hang along the edges. Balls that hit the ceiling mostly go straight up the middle. Run the baffles across the room, wall to wall, at the positions in the baffle section.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>Curtain tracks on a sloped ceiling</h3><p>On a track that follows the 15.5&deg; slope, the trolleys drift toward the back wall. A straight-hemmed curtain will also drag on the floor at one end and float at the other. Mount the side tracks level on the walls at about 100&Prime;.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>The back-wall curtain sits behind the screen</h3><p>The screen hangs 12&Prime; off the back wall, so a curtain on that wall is hidden. It also takes width you need. Drop it, or put the track in front of the screen as a cover when you're not playing.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>The projector and shelf are in the line of fire</h3><p>Both sit in front of the ball, where skied shots and shanks go. The projector needs a cage, and two deep baffles on the golfer's side of it. The shelf light needs a guard or a recessed spot.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>The pinspot isn't a hitting light</h3><p>The Czgor is about 275 lumens with a 20&deg; RGB/disco beam. It's fine for accent, but it's dim, and camera-based launch monitors can misread with color-cycling or flicker. Run it steady white and add a neutral flicker-free flood light.</p></div>
+<div class="issue"><span class="tag t3">Check</span><h3>Swing clearance at the 112&Prime; header</h3><p>You'll be swinging just outside the opening, under or beside a 9&prime;4&Prime; header and the main room's ceiling. Tall players with a driver can get close to that. Make slow test swings before you buy anything else.</p></div>
+<div class="issue"><span class="tag t3">Check</span><h3>Launch monitor not named</h3><p>Radar units need 7&ndash;9&prime; behind the ball and 16&ndash;21&prime; of total depth. Camera units beside the ball need almost none. Which kind you have decides whether this layout works.</p></div>
+<div class="issue"><span class="tag t3">Check</span><h3>Screen size and aspect not given</h3><p>The math below assumes a 4:3, 10&prime; &times; 7.5&prime; screen. With a 16:9 screen, the projector has to hang 87&Prime; low, right in the swing and ball path. See the screen table.</p></div>
+<div class="issue"><span class="tag t3">Check</span><h3>Width is tight</h3><p>138&Prime; minus curtain stacks leaves about 130&Prime;. A 120&Prime;-wide screen fits with about 4&Prime; per side. Ten feet is the usual minimum for one-handed play, so mixed righty/lefty play needs care with the ball spot.</p></div>
+</div>
+<p class="note">How I read the dimensions: 11.5&prime; is the inside width. 112&Prime; is measured from the inside face of the old exterior wall to the back wall. The opening (header) is 112&Prime; tall. The ceiling is 134&Prime; just inside the opening and falls in a straight line to 103&Prime; at the back wall. If any of that is wrong, the numbers below shift.</p>
+</div></section>
+
+<style>.plan{max-width:900px;margin:16px auto 0}</style>
+<section id="layout"><div class="w">
+<h2>The layout that works</h2>
+<p>The screen sits 12&Prime; off the back wall. The projector hangs from the ceiling 21&Prime; into the bay. The ball sits 20&Prime; outside the opening, which puts it 10&prime; from the screen. Five baffles run across the room, wall to wall.</p>
+<div class="plan">
+<svg viewBox="0 0 815 650" role="img" aria-label="Top-down plan of the bay with screen, projector, baffles, curtains, mat, ball and launch monitor positions" style="width:100%;height:auto;display:block">
+<rect x="100" y="196" width="240" height="240" fill="var(--turf)" opacity=".25"/>
+<text x="110" y="216" font-size="15" fill="var(--ink)">5&prime; &times; 5&prime; mat</text>
+<g stroke="var(--ink)" stroke-width="4"><line x1="300" y1="40" x2="748" y2="40"/><line x1="300" y1="592" x2="748" y2="592"/><line x1="748" y1="40" x2="748" y2="592"/></g>
+<rect x="276" y="18" width="24" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2"/>
+<rect x="276" y="592" width="24" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="2"/>
+<text x="288" y="638" font-size="14" fill="var(--mute)" text-anchor="middle">opening</text>
+<g stroke="#ff7a1a" stroke-width="3" stroke-dasharray="10 5"><line x1="308" y1="52" x2="700" y2="52"/><line x1="308" y1="580" x2="700" y2="580"/></g>
+<text x="500" y="72" font-size="15" fill="var(--ink)" text-anchor="middle">level curtain track @ ~100&Prime;</text>
+<g stroke="var(--turf)" stroke-width="5" opacity=".9"><line x1="316" y1="56" x2="316" y2="576"/><line x1="332" y1="56" x2="332" y2="576"/><line x1="480" y1="56" x2="480" y2="576"/><line x1="600" y1="56" x2="600" y2="576"/><line x1="688" y1="56" x2="688" y2="576"/></g>
+<line x1="700" y1="76" x2="700" y2="556" stroke="var(--ink)" stroke-width="7"/>
+<text x="712" y="320" font-size="15" fill="var(--ink)" transform="rotate(90 712 320)" text-anchor="middle">screen 120&Prime;</text>
+<rect x="339" y="299" width="45" height="34" rx="3" fill="var(--ink)"/>
+<circle cx="384" cy="316" r="5" fill="#ff7a1a"/>
+<text x="392" y="296" font-size="15" fill="var(--ink)">projector</text>
+<path d="M 384 316 L 700 76 L 700 556 Z" fill="#4fb3e8" opacity=".15"/>
+<circle cx="222" cy="316" r="6" fill="var(--ink)"/><text x="232" y="336" font-size="15" fill="var(--ink)">ball</text>
+<circle cx="222" cy="204" r="16" fill="none" stroke="var(--mute)" stroke-width="3"/><text x="222" y="180" font-size="14" fill="var(--mute)" text-anchor="middle">righty</text>
+<rect x="210" y="404" width="24" height="16" fill="#4fb3e8"/><text x="222" y="452" font-size="14" fill="var(--ink)" text-anchor="middle">camera LM</text>
+<text x="40" y="320" font-size="14" fill="var(--ink)">&larr; radar LM</text><text x="40" y="338" font-size="14" fill="var(--ink)">7&ndash;9&prime; back</text>
+<text x="316" y="316" font-size="18" fill="#ff7a1a" text-anchor="middle">&#9733;</text>
+<line x1="222" y1="620" x2="700" y2="620" stroke="var(--ink)" stroke-width="1.5"/><text x="460" y="614" font-size="15" fill="var(--ink)" text-anchor="middle">ball to screen 120&Prime;</text>
+<line x1="772" y1="40" x2="772" y2="592" stroke="var(--ink)" stroke-width="1.5"/><text x="786" y="316" font-size="15" fill="var(--ink)" transform="rotate(90 786 316)" text-anchor="middle">138&Prime; wide</text>
+</svg>
+<p class="note">Top-down view, to scale. Green lines are baffles, the orange dashes are curtain tracks, and the star is the pinspot under the shelf. Mat size and ball spot are suggestions.</p>
+</div>
+<h3>Key positions</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Distance from old wall (into bay)</th><th>Height</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Ball / tee</td><td>&minus;20&Prime; (outside opening)</td><td>floor</td><td>Centered on the screen. Gives 10&prime; to the screen.</td></tr>
+<tr><td>Projector lens</td><td>20.6&Prime;</td><td>114.4&Prime;</td><td>Hung upside down, about 14&Prime; below the ceiling, centered side to side.</td></tr>
+<tr><td>Screen face</td><td>100&Prime;</td><td>picture 10&Prime;&ndash;100&Prime;</td><td>Frame from about 4&Prime; to 101&Prime;. Ceiling here is 106.3&Prime;.</td></tr>
+<tr><td>Back wall</td><td>112&Prime;</td><td>103&Prime; ceiling</td><td>12&Prime; behind the screen so it doesn't bounce balls back.</td></tr>
+<tr><td>Light shelf</td><td>0&ndash;8&Prime;</td><td>~118&Prime;</td><td>Pinspot hangs under the shelf, aimed back and down at the ball.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="projector"><div class="w">
+<h2>Projector: Optoma GT2300HDR on a ceiling drop mount</h2>
+<p>This is a short-throw projector with a fixed lens, so the only way to change the picture size is to move the projector. Lens-to-screen distance = picture width &times; 0.496. For a 4:3 screen, figure the width from the screen height: width = height &times; 16 &divide; 9.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Spec</th><th>Value</th><th>What it means here</th></tr></thead><tbody>
+<tr><td>Display</td><td>DLP, 1920&times;1080 native, 16:9 (4:3 compatible)</td><td>A 4:3 screen uses 1440&times;1080 of the pixels. The black side bars spill onto the curtains.</td></tr>
+<tr><td>Brightness</td><td>3,600 lumens (ISO)</td><td>Plenty for a 10&prime; &times; 7.5&prime; screen if you control the main room's light.</td></tr>
+<tr><td>Contrast</td><td>300,000:1 (dynamic 2,000,000:1)</td><td>&mdash;</td></tr>
+<tr><td>Light source</td><td>Laser, 30,000 h (Eco)</td><td>No lamps to replace. Instant on.</td></tr>
+<tr><td>Throw ratio</td><td>0.496:1, fixed zoom, no lens shift</td><td>Position sets the size. Can't be adjusted afterward without digital zoom.</td></tr>
+<tr><td>Projection distance</td><td>12.99&Prime;&ndash;129.92&Prime; (30&Prime;&ndash;300&Prime; diagonal)</td><td>79.4&Prime; for this screen.</td></tr>
+<tr><td>Offset</td><td>116%</td><td>Upside down, the top of the picture is 0.16 &times; picture height below the lens.</td></tr>
+<tr><td>Keystone</td><td>&plusmn;15&deg; H and V</td><td>Use it only to trim. Keystone costs sharpness, so level the projector instead.</td></tr>
+<tr><td>HDR</td><td>HDR10, HLG</td><td>&mdash;</td></tr>
+<tr><td>Size / weight</td><td>about 4.5 &times; 10.8 &times; 8.5&Prime;, 6.3 lb</td><td>Any mount rated 15 lb or more is fine.</td></tr>
+<tr><td>Power</td><td>about 160 W, 100&ndash;240 V</td><td>Needs an outlet at the ceiling mount.</td></tr>
+</tbody></table></div>
+<h3>Where it goes for each screen size</h3>
+<p>Picture top is set just under the ceiling at the screen. "Drop" is the distance from the ceiling to the lens.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Screen</th><th>Full 16:9 picture</th><th>Lens to screen</th><th>Lens from old wall</th><th>Lens height</th><th>Drop</th><th>Verdict</th></tr></thead><tbody>
+<tr><td><b>4:3 &middot; 120&times;90&Prime;</b></td><td>160&times;90&Prime;</td><td>79.4&Prime;</td><td>20.6&Prime;</td><td>114.4&Prime;</td><td>13.9&Prime;</td><td><b>Recommended.</b> Tallest picture, and the projector sits highest.</td></tr>
+<tr><td>4:3 &middot; 112&times;84&Prime;</td><td>149&times;84&Prime;</td><td>74.1&Prime;</td><td>25.9&Prime;</td><td>111.4&Prime;</td><td>15.4&Prime;</td><td>Good. More room beside the screen.</td></tr>
+<tr><td>4:3 &middot; 108&times;81&Prime;</td><td>144&times;81&Prime;</td><td>71.4&Prime;</td><td>28.6&Prime;</td><td>109.0&Prime;</td><td>17.1&Prime;</td><td>OK.</td></tr>
+<tr><td>16:10 &middot; 128&times;80&Prime;</td><td>142&times;80&Prime;</td><td>70.5&Prime;</td><td>29.5&Prime;</td><td>108.8&Prime;</td><td>17.0&Prime;</td><td>Too wide once the curtains stack.</td></tr>
+<tr><td>16:9 &middot; 120&times;67.5&Prime;</td><td>120&times;67.5&Prime;</td><td>59.5&Prime;</td><td>40.5&Prime;</td><td>86.8&Prime;</td><td>36.0&Prime;</td><td><b>Avoid.</b> The projector hangs at 7&prime;3&Prime;, in the ball's path.</td></tr>
+</tbody></table></div>
+<p class="note">The figures come from Optoma's published throw ratio. Real units vary a few percent, so check with a test pattern before you fix the screen frame. Upright on the shelf, the lens would be about 92&Prime; from the screen, giving about 185&times;104&Prime;. That's why the shelf plan fails.</p>
+<h3>Mount and setup</h3>
+<ul>
+<li><b>Mount:</b> a universal ceiling mount with a 6&ndash;18&Prime; adjustable extension pole and a sloped-ceiling adapter that tilts at least 16&deg;. The ceiling falls 15.5&deg;, and the projector has to hang level. Screw it into a rafter or into blocking added between rafters, not into drywall alone.</li>
+<li><b>Menu:</b> set the projection mode to <i>Front&ndash;Ceiling</i>, the aspect to <i>4:3</i>, and turn on the low-latency game mode.</li>
+<li><b>Protection:</b> put a projector cage or hood around it with the lens window open, plus the two deep baffles on the golfer's side (next section).</li>
+<li><b>Fallback if the projector must stay on the shelf:</b> mount it upside down under the shelf and use the digital zoom/Smart Fit to shrink the picture about 14%. You lose about 14% of the resolution in each direction, and the picture top still sits close to the ceiling. Only worth it if you can't run power to the ceiling.</li>
+</ul>
+</div></section>
+
+<section id="screen"><div class="w">
+<h2>Impact screen and frame</h2>
+<ul>
+<li><b>Size:</b> 4:3, about 10&prime; wide &times; 7.5&prime; tall (120&times;90&Prime; of picture). The frame can run about 4&Prime;&ndash;101&Prime; off the floor. The ceiling at the screen is 106.3&Prime;, which leaves room for the top baffle.</li>
+<li><b>Gap:</b> 12&ndash;16&Prime; between the screen and the back wall, so the screen can give without the ball reaching the drywall.</li>
+<li><b>Mounting:</b> tension it with bungees or ball ties, not drum-tight. A tight screen sends balls back at the golfer. Attach the frame to the floor and the side walls, not to the sloped ceiling.</li>
+<li><b>Edges:</b> black side masking (the curtains) to soak up spill from the 16:9 bars. A foam bumper along the bottom stops rollers and kick-back.</li>
+<li><b>Width check:</b> 138&Prime; room &minus; about 4&Prime; per curtain stack = about 130&Prime; clear. A 120&Prime; screen leaves about 5&Prime; per side.</li>
+</ul>
+</div></section>
+
+<section id="baffles"><div class="w">
+<h2>Ceiling baffles: five across, cleared for the beam</h2>
+<p>Hang each baffle from a cable that runs wall to wall, side to side, across the bay. Use turnbuckles at one end and eye-lags into studs. Use impact-rated vinyl or ballistic nylon. The two baffles behind the projector can be deep. The three in front must end above the beam.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Baffle</th><th>From old wall</th><th>Ceiling there</th><th>Bottom edge</th><th>Depth</th><th>Job</th></tr></thead><tbody>
+<tr><td>1</td><td>4&Prime;</td><td>132.9&Prime;</td><td>110&Prime;</td><td>~23&Prime;</td><td>Catches skied shots. Shields the projector body.</td></tr>
+<tr><td>2</td><td>8&Prime;</td><td>131.8&Prime;</td><td>110&Prime;</td><td>~22&Prime;</td><td>Second layer in front of the projector cage.</td></tr>
+<tr><td>3</td><td>45&Prime;</td><td>121.5&Prime;</td><td>113&Prime; (beam top 110.0&Prime;)</td><td>~8.5&Prime;</td><td>Protects the ceiling over the beam.</td></tr>
+<tr><td>4</td><td>75&Prime;</td><td>113.2&Prime;</td><td>106&Prime; (beam top 104.5&Prime;)</td><td>~7&Prime;</td><td>Protects the ceiling over the beam.</td></tr>
+<tr><td>5 (top cover)</td><td>97&ndash;100&Prime;</td><td>107&Prime;</td><td>meets screen top at 101&Prime;</td><td>angled</td><td>Closes the gap over the screen so balls can't go over.</td></tr>
+</tbody></table></div>
+<p class="note">Check with a string: run a taut string from the lens to the top edge of the screen. Each baffle's bottom edge must clear it by about 1&Prime;.</p>
+</div></section>
+
+<section id="curtains"><div class="w">
+<h2>Trolley curtains</h2>
+<ul>
+<li><b>Side walls:</b> mount the tracks level on the walls at about 100&Prime;, running from the opening to the screen edge. That keeps the curtains a uniform 100&Prime; long and stops the trolleys sliding downhill. Pad the triangle of wall above the track near the opening (up to about 34&Prime; tall), or let baffles 1&ndash;2 cover it.</li>
+<li><b>Material:</b> balls come off the club at over 100 mph. Use impact-rated enclosure fabric or netting, or put a layer of impact netting behind decorative curtains. Black or dark gray soaks up projector spill.</li>
+<li><b>Stack:</b> pulled open, each curtain bunches 4&ndash;6&Prime; deep. Plan the screen width around that.</li>
+<li><b>Back wall:</b> drop this track. If you want to hide the screen, hang a straight track just in front of the screen face (about 97&Prime; from the old wall). The curtains stack at the sides while you play.</li>
+</ul>
+</div></section>
+
+<section id="lighting"><div class="w">
+<h2>Lighting: the pinspot plus a real hitting light</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Spec</th><th>Use</th></tr></thead><tbody>
+<tr><td>Czgor 15W pinspot (RGBW 4-in-1)</td><td>About 275 lm, 20&deg; beam, dimmable, IR remote (button battery), about 12 oz. Retailer listing.</td><td>Accent light on the ball. From about 10&prime; away, a 20&deg; beam makes a pool about 3.5&prime; across. Set it to steady white. No strobe or color modes while hitting.</td></tr>
+<tr><td>Add: neutral LED flood or wall-wash</td><td>4000&ndash;5000 K, flicker-free driver, about 1,500&ndash;3,000 lm, on a dimmer</td><td>Even light on the mat and golfer for camera launch monitors. Aim it away from the screen.</td></tr>
+</tbody></table></div>
+<ul>
+<li>Hang the pinspot under the shelf and aim it back and down through the opening at the ball. Your shadow then falls behind you, not on the ball.</li>
+<li>Keep both beams off the screen. Any light that lands on it washes out the picture.</li>
+<li>Put a small guard over the shelf front. It's in front of the ball, so a thin shot can reach it.</li>
+</ul>
+</div></section>
+
+<section id="monitor"><div class="w">
+<h2>Launch monitor: which kinds fit</h2>
+<p>The ball sits 10&prime; from the screen, and there's only open floor behind it in the main room. Which kind of launch monitor you have decides the rest.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Examples</th><th>Placement</th><th>Fit in this bay</th></tr></thead><tbody>
+<tr><td>Camera, beside the ball</td><td>Bushnell Launch Pro / Foresight GC3, SkyTrak+, Square, Uneekor EYE Mini</td><td>Across the ball from the golfer, about 2&ndash;3&prime; away</td><td><b>Best fit.</b> Needs almost no depth. Needs bright, flicker-free light.</td></tr>
+<tr><td>Overhead camera</td><td>Uneekor EYE XO2, Foresight GCHawk, Trackman iO</td><td>On the ceiling above the hitting area</td><td><b>Check.</b> The mount point is the main room's ceiling or the header. Confirm the height range and that the bracket can reach.</td></tr>
+<tr><td>Radar, behind the ball</td><td>FlightScope Mevo+, Garmin R10, Trackman 4</td><td>6&ndash;9&prime; behind the ball</td><td><b>Only if the main room is deep.</b> Needs about 16&ndash;21&prime; total. Trackman 4 wants about 18&prime; or more from screen to unit.</td></tr>
+</tbody></table></div>
+<p class="note">Also needed: a USB or Wi-Fi link from the launch monitor to the PC, plus a phone or tablet for setup and firmware.</p>
+</div></section>
+
+<section id="power"><div class="w">
+<h2>Power, PC and cables</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Load</th><th>About</th><th>Where</th></tr></thead><tbody>
+<tr><td>Projector</td><td>160 W</td><td>Ceiling outlet at the mount</td></tr>
+<tr><td>Sim PC (gaming GPU)</td><td>350&ndash;750 W</td><td>Cabinet in the main room or under the shelf, out of the ball's path</td></tr>
+<tr><td>Pinspot + flood</td><td>15 W + 20&ndash;40 W</td><td>Shelf outlet / switched circuit</td></tr>
+<tr><td>Launch monitor, monitor/tablet</td><td>&lt;50 W</td><td>Hitting area</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Circuit:</b> the total is under about 1,000 W, so one 15 A circuit carries it. A dedicated 20 A circuit gives headroom. Have a licensed electrician add the ceiling outlet at the projector and an outlet at the shelf.</li>
+<li><b>Video:</b> a fiber (active optical) HDMI cable, 18 Gbps or faster, long enough to reach from the PC to the projector along the ceiling. Usually 25&ndash;35&prime;. Run it in a raceway or behind the drywall before the baffles go up.</li>
+<li><b>Data:</b> wired Ethernet to the PC if you can. An active USB extension if the launch monitor connects by cable.</li>
+<li><b>Surge:</b> put a surge protector on the PC and projector.</li>
+<li><b>Software:</b> GSPro, E6 Connect, Awesome Golf or your launch monitor's own app. Check its current PC requirements before you buy a GPU.</li>
+</ul>
+</div></section>
+
+<style>.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}.steps li{border-left:4px solid var(--sky);padding:6px 0 6px 14px;max-width:none}.steps b{display:block}</style>
+<section id="build"><div class="w">
+<h2>Build order</h2>
+<ol class="steps">
+<li><b>Measure the unknowns</b>Main-room ceiling height, open floor behind the opening, the opening's width, the floor step at the threshold, and the tallest player.</li>
+<li><b>Swing test</b>Put tape on the floor at the ball spot, 20&Prime; outside the opening. Make slow driver swings with the tallest player and mark where the club gets close to anything.</li>
+<li><b>Rough-in</b>Blocking in the ceiling for the projector mount and baffle cables. Ceiling and shelf outlets. HDMI and Ethernet runs.</li>
+<li><b>Hang the projector first</b>Lens 20.6&Prime; in, about 114&Prime; high, level. Project a 4:3 test pattern on the back wall and mark the picture's edges.</li>
+<li><b>Build the screen frame to the marks</b>Set it 12&Prime; off the back wall, then hang the screen loosely.</li>
+<li><b>Baffles</b>Run the cables, then check the three front baffles with the lens-to-screen-top string.</li>
+<li><b>Curtain tracks</b>Level side tracks at about 100&Prime;, then pad the wall above them near the opening.</li>
+<li><b>Lighting</b>Aim the pinspot and flood at the mat, keeping both off the screen.</li>
+<li><b>Launch monitor and software</b>Place, calibrate and align the launch monitor to the target line, then fine-tune the picture.</li>
+</ol>
+</div></section>
+
+<section id="measure"><div class="w">
+<h2>Still to measure or decide</h2>
+<ul>
+<li>Which launch monitor? This decides the ball spot and how much main-room floor you need.</li>
+<li>Exact size and aspect of the impact screen you have.</li>
+<li>The main room's ceiling height and depth behind the opening.</li>
+<li>Whether the opening is the full 11.5&prime; or has wall returns.</li>
+<li>Righty only, or lefties too? That changes how much space each side of the ball needs.</li>
+<li>Windows in the main room. Daylight on the screen washes out even 3,600 lumens.</li>
+</ul>
+</div></section>
+
+<section id="sources"><div class="w">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.optomausa.com/product/gt2300hdr">Optoma GT2300HDR product page</a>: throw ratio, screen sizes, keystone</li>
+<li><a href="https://region-resource.optoma.com/products/documents/rmlM3yE8XIUyJ53XpqOqIw4Y8kTjwubTRYD2Bnoe.pdf">Optoma GT2300HDR datasheet</a>: projection distance, fixed zoom, 116% offset</li>
+<li><a href="https://www.projectorcentral.com/Optoma-GT2300HDR.htm">ProjectorCentral GT2300HDR</a>: size, weight, power, no lens shift</li>
+<li><a href="https://www.desertcart.co.th/products/464875783">Czgor 15W pinspot listing</a>: lumens, beam angle</li>
+<li><a href="https://www.playbetter.com/blogs/golf/compare-golf-launch-monitors-by-space-requirements">PlayBetter launch monitor space guide</a>: radar spacing and total depth</li>
+<li><a href="https://mygolfspy.com/news-opinion/how-much-space-do-you-need-to-build-a-golf-simulator/">MyGolfSpy space guide</a>: screen-to-wall gap, radar distances</li>
+<li><a href="https://www.trackman.com/blog/golf/how-much-room-for-a-golf-simulator">Trackman room guide</a>: Trackman 4 room minimums</li>
+</ul>
+<p class="note">Room geometry is worked out from the dimensions given. The ceiling is assumed to slope in a straight line. Check every mount point on site before drilling.</p>
+</div></section>
+
+</body>
+</html>
