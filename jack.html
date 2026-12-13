@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Golf bay build plan</title>
-<meta name="claude:search" content="A build plan for a home golf simulator in a small room bump-out with a sloped ceiling. It lists problems with the original layout, then gives a corrected plan with side and top-down diagrams, projector placement math, ceiling baffle clearances, curtain, lighting, launch monitor and electrical specs, and a build order checklist.">
+<meta name="claude:search" content="A build plan for a home golf simulator in a small room bump-out with a sloped ceiling. It lists problems with the original layout, then gives a corrected plan with side and top-down diagrams, projector placement math, a fabric ceiling canopy cleared for the projector beam, curtain, lighting, launch monitor and electrical specs, and a build order checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 </div>
 </div>
 <div class="elev">
-<svg viewBox="0 0 800 610" role="img" aria-label="Side view of the bay showing ceiling slope, projector, beam, screen, baffles, light and golfer" style="width:100%;height:auto;display:block">
+<svg viewBox="0 0 800 610" role="img" aria-label="Side view of the bay showing ceiling slope, projector, beam, screen, canopy, light and golfer" style="width:100%;height:auto;display:block">
 <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="var(--mute)" stroke-width="2"/></pattern></defs>
 <!-- beam -->
 <polygon points="384,122 700,180 700,540" fill="#4fb3e8" opacity=".22"/>
@@ -76,13 +76,10 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <text x="690" y="370" font-size="15" fill="var(--ink)" text-anchor="end">screen</text>
 <text x="690" y="388" font-size="15" fill="var(--ink)" text-anchor="end">10&prime; &times; 7.5&prime;</text>
 <text x="724" y="600" font-size="14" fill="var(--mute)" text-anchor="middle">12&Prime; gap</text>
-<!-- baffles -->
-<g stroke="var(--turf)" stroke-width="5" stroke-linecap="round">
-<line x1="316" y1="49" x2="316" y2="140"/><line x1="332" y1="53" x2="332" y2="140"/>
-<line x1="480" y1="94" x2="480" y2="128"/><line x1="600" y1="127" x2="600" y2="156"/>
-<line x1="688" y1="152" x2="700" y2="176"/>
-</g>
-<text x="480" y="84" font-size="15" fill="var(--turf)" text-anchor="middle">baffles</text>
+<!-- canopy -->
+<polygon points="308,44 748,168 700,170 696,170 308,76" fill="var(--turf)" opacity=".12"/>
+<line x1="308" y1="76" x2="696" y2="170" stroke="var(--turf)" stroke-width="5" stroke-linecap="round"/>
+<text x="610" y="110" font-size="15" fill="var(--turf)" text-anchor="middle">canopy, 4&ndash;7&Prime; below ceiling</text>
 <!-- projector -->
 <line x1="360" y1="61" x2="360" y2="113" stroke="var(--ink)" stroke-width="3"/>
 <rect x="339" y="113" width="45" height="18" rx="3" fill="var(--ink)"/>
@@ -113,7 +110,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 </div>
 </div></header>
 
-<nav class="scroll" aria-label="Sections"><a href="#issues">Issues</a><a href="#layout">Layout</a><a href="#swing">Swing clearance</a><a href="#projector">Projector</a><a href="#screen">Screen</a><a href="#baffles">Baffles</a><a href="#curtains">Curtains</a><a href="#lighting">Lighting</a><a href="#monitor">Launch monitor</a><a href="#power">Power &amp; PC</a><a href="#build">Build order</a><a href="#measure">To measure</a><a href="#sources">Sources</a></nav>
+<nav class="scroll" aria-label="Sections"><a href="#issues">Issues</a><a href="#layout">Layout</a><a href="#swing">Swing clearance</a><a href="#projector">Projector</a><a href="#screen">Screen</a><a href="#canopy">Canopy</a><a href="#curtains">Curtains</a><a href="#lighting">Lighting</a><a href="#monitor">Launch monitor</a><a href="#power">Power &amp; PC</a><a href="#build">Build order</a><a href="#measure">To measure</a><a href="#sources">Sources</a></nav>
 
 <style>
 .issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:20px}
@@ -129,13 +126,13 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <div class="issue"><span class="tag t1">Must fix</span><h3>Projector on the old-wall shelf</h3><p>The GT2300HDR has a fixed 0.496:1 lens with no zoom and no lens shift. From the shelf, the lens is about 92&Prime; from the screen, so the image is roughly 185&Prime; &times; 104&Prime; (16:9). Even cropped to 4:3 it's 139&Prime; wide, wider than the room. Fix: hang it from the ceiling about 21&Prime; into the bay.</p></div>
 <div class="issue"><span class="tag t1">Must fix</span><h3>The room is too shallow to hit from inside it</h3><p>The bay is 112&Prime; deep. Once the screen sits 12&Prime; off the back wall, only 100&Prime; is left. Golf sims want the ball 8&ndash;10&prime; from the screen, plus room to stand and swing. The ball and golfer have to be just outside the opening, in the main room.</p></div>
 <div class="issue"><span class="tag t1">Must fix</span><h3>Beam offset sets the projector height</h3><p>A 116% offset with no lens shift means the top of the picture lands about 14&Prime; below the lens. To fill a screen that tops out at 100&Prime;, the lens has to be at about 114&Prime;. That only works if the projector is on a drop mount in the bay.</p></div>
-<div class="issue"><span class="tag t2">Should fix</span><h3>Baffles vs. the projector beam</h3><p>Between the projector and the screen, the beam passes only 6&ndash;13&Prime; below the sloped ceiling. Full-depth baffles there would cut off the top of the picture. Hang deep baffles behind the projector and only shallow ones in front of it.</p></div>
-<div class="issue"><span class="tag t2">Should fix</span><h3>A perimeter "C" wire protects the wrong spots</h3><p>If the C-shaped wire runs around the three walls, the baffles hang along the edges. Balls that hit the ceiling mostly go straight up the middle. Run the baffles across the room, wall to wall, at the positions in the baffle section.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>The canopy must stay above the projector beam</h3><p>Between the projector and the screen, the beam passes only 6&ndash;13&Prime; below the sloped ceiling. A canopy that sags or hangs at one depth would cut off the top of the picture. Hang it on a plane slightly steeper than the ceiling: 7&Prime; down at the opening, 4&Prime; down at the screen.</p></div>
+<div class="issue"><span class="tag t3">Solved</span><h3>C-wire baffles replaced by a canopy</h3><p>A perimeter wire would have hung baffles along the edges, while balls that hit the ceiling mostly go up the middle. A full-width canopy covers the whole bay ceiling, opening to screen, and also closes the gap over the screen.</p></div>
 <div class="issue"><span class="tag t2">Should fix</span><h3>Curtain tracks on a sloped ceiling</h3><p>On a track that follows the 15.5&deg; slope, the trolleys drift toward the back wall. A straight-hemmed curtain will also drag on the floor at one end and float at the other. Mount the side tracks level on the walls at about 100&Prime;.</p></div>
 <div class="issue"><span class="tag t2">Should fix</span><h3>The back-wall curtain sits behind the screen</h3><p>The screen hangs 12&Prime; off the back wall, so a curtain on that wall is hidden. It also takes width you need. Drop it, or put the track in front of the screen as a cover when you're not playing.</p></div>
-<div class="issue"><span class="tag t2">Should fix</span><h3>The projector and shelf are in the line of fire</h3><p>Both sit in front of the ball, where skied shots and shanks go. The projector needs a cage, and two deep baffles on the golfer's side of it. The shelf light needs a guard or a recessed spot.</p></div>
+<div class="issue"><span class="tag t2">Should fix</span><h3>The projector and shelf are in the line of fire</h3><p>Both sit in front of the ball, where skied shots and shanks go. The projector hangs below the canopy, so it needs a hard cage with a padded face on the golfer's side. The shelf light needs a guard or a recessed spot.</p></div>
 <div class="issue"><span class="tag t2">Should fix</span><h3>The pinspot isn't a hitting light</h3><p>The Czgor is about 275 lumens with a 20&deg; RGB/disco beam. It's fine for accent, but it's dim, and camera-based launch monitors can misread with color-cycling or flicker. Run it steady white and add a neutral flicker-free flood light.</p></div>
-<div class="issue"><span class="tag t3">Solved</span><h3>Swing clearance at the 112&Prime; header</h3><p>With a driver, the club peaks about 3&ndash;3&frac12;&prime; above the golfer's height, within about 2&frac12;&prime; in front of or behind the chest. Stand with your chest 36&Prime; outside the opening (ball 30&Prime; out) so the follow-through stays clear of the projector baffles. The main room's ceiling is over 10&prime;, so the 112&Prime; header is the only low spot, and this position keeps the peak of the swing out from under it.</p></div>
+<div class="issue"><span class="tag t3">Solved</span><h3>Swing clearance at the 112&Prime; header</h3><p>With a driver, the club peaks about 3&ndash;3&frac12;&prime; above the golfer's height, within about 2&frac12;&prime; in front of or behind the chest. Stand with your chest 36&Prime; outside the opening (ball 30&Prime; out) so the follow-through stays clear of the projector. The main room's ceiling is over 10&prime;, so the 112&Prime; header is the only low spot, and this position keeps the peak of the swing out from under it.</p></div>
 <div class="issue"><span class="tag t3">Check</span><h3>Launch monitor not named</h3><p>Radar units need 7&ndash;9&prime; behind the ball and 16&ndash;21&prime; of total depth. Camera units beside the ball need almost none. Which kind you have decides whether this layout works.</p></div>
 <div class="issue"><span class="tag t3">Check</span><h3>Screen size and aspect not given</h3><p>The math below assumes a 4:3, 10&prime; &times; 7.5&prime; screen. With a 16:9 screen, the projector has to hang 87&Prime; low, right in the swing and ball path. See the screen table.</p></div>
 <div class="issue"><span class="tag t3">Check</span><h3>Width is tight</h3><p>138&Prime; minus curtain stacks leaves about 130&Prime;. A 120&Prime;-wide screen fits with about 4&Prime; per side. Ten feet is the usual minimum for one-handed play, so mixed righty/lefty play needs care with the ball spot.</p></div>
@@ -146,9 +143,9 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <style>.plan{max-width:900px;margin:16px auto 0}</style>
 <section id="layout"><div class="w">
 <h2>The layout that works</h2>
-<p>The screen sits 12&Prime; off the back wall. The projector hangs from the ceiling 21&Prime; into the bay. The ball sits 30&Prime; outside the opening, with your chest about 36&Prime; out. That puts the ball 10&prime;10&Prime; from the screen. Five baffles run across the room, wall to wall.</p>
+<p>The screen sits 12&Prime; off the back wall. The projector hangs from the ceiling 21&Prime; into the bay. The ball sits 30&Prime; outside the opening, with your chest about 36&Prime; out. That puts the ball 10&prime;10&Prime; from the screen. A fabric canopy covers the bay's ceiling from the opening to the top of the screen.</p>
 <div class="plan">
-<svg viewBox="0 0 815 650" role="img" aria-label="Top-down plan of the bay with screen, projector, baffles, curtains, mat, ball and launch monitor positions" style="width:100%;height:auto;display:block">
+<svg viewBox="0 0 815 650" role="img" aria-label="Top-down plan of the bay with screen, projector, canopy, curtains, mat, ball and launch monitor positions" style="width:100%;height:auto;display:block">
 <rect x="60" y="196" width="240" height="240" fill="var(--turf)" opacity=".25"/>
 <text x="66" y="216" font-size="15" fill="var(--ink)">5&prime; &times; 5&prime; mat</text>
 <g stroke="var(--ink)" stroke-width="4"><line x1="300" y1="40" x2="748" y2="40"/><line x1="300" y1="592" x2="748" y2="592"/><line x1="748" y1="40" x2="748" y2="592"/></g>
@@ -157,7 +154,8 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <text x="288" y="638" font-size="14" fill="var(--mute)" text-anchor="middle">opening</text>
 <g stroke="#ff7a1a" stroke-width="3" stroke-dasharray="10 5"><line x1="308" y1="52" x2="700" y2="52"/><line x1="308" y1="580" x2="700" y2="580"/></g>
 <text x="500" y="72" font-size="15" fill="var(--ink)" text-anchor="middle">level curtain track @ ~100&Prime;</text>
-<g stroke="var(--turf)" stroke-width="5" opacity=".9"><line x1="316" y1="56" x2="316" y2="576"/><line x1="332" y1="56" x2="332" y2="576"/><line x1="480" y1="56" x2="480" y2="576"/><line x1="600" y1="56" x2="600" y2="576"/><line x1="688" y1="56" x2="688" y2="576"/></g>
+<rect x="308" y="44" width="388" height="544" fill="var(--turf)" opacity=".13" stroke="var(--turf)" stroke-width="3"/>
+<text x="500" y="572" font-size="15" fill="var(--turf)" text-anchor="middle">canopy overhead</text>
 <line x1="700" y1="76" x2="700" y2="556" stroke="var(--ink)" stroke-width="7"/>
 <text x="712" y="320" font-size="15" fill="var(--ink)" transform="rotate(90 712 320)" text-anchor="middle">screen 120&Prime;</text>
 <rect x="339" y="299" width="45" height="34" rx="3" fill="var(--ink)"/>
@@ -172,7 +170,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <line x1="180" y1="620" x2="700" y2="620" stroke="var(--ink)" stroke-width="1.5"/><text x="460" y="614" font-size="15" fill="var(--ink)" text-anchor="middle">ball to screen 130&Prime; (10&prime;10&Prime;)</text>
 <line x1="772" y1="40" x2="772" y2="592" stroke="var(--ink)" stroke-width="1.5"/><text x="786" y="316" font-size="15" fill="var(--ink)" transform="rotate(90 786 316)" text-anchor="middle">138&Prime; wide</text>
 </svg>
-<p class="note">Top-down view, to scale. Green lines are baffles, the orange dashes are curtain tracks, and the star is the pinspot under the shelf. Mat size and ball spot are suggestions.</p>
+<p class="note">Top-down view, to scale. The green area is the canopy overhead, the orange dashes are curtain tracks, and the star is the pinspot under the shelf. Mat size and ball spot are suggestions.</p>
 </div>
 <h3>Key positions</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Distance from old wall (into bay)</th><th>Height</th><th>Notes</th></tr></thead><tbody>
@@ -181,6 +179,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <tr><td>Projector lens</td><td>20.6&Prime;</td><td>114.4&Prime;</td><td>Hung upside down, about 14&Prime; below the ceiling, centered side to side.</td></tr>
 <tr><td>Screen face</td><td>100&Prime;</td><td>picture 10&Prime;&ndash;100&Prime;</td><td>Frame from about 4&Prime; to 101&Prime;. Ceiling here is 106.3&Prime;.</td></tr>
 <tr><td>Back wall</td><td>112&Prime;</td><td>103&Prime; ceiling</td><td>12&Prime; behind the screen so it doesn't bounce balls back.</td></tr>
+<tr><td>Canopy</td><td>2&Prime; to 99&Prime;</td><td>126&Prime; &rarr; 102.5&Prime;</td><td>Flat plane, 4&ndash;7&Prime; below the ceiling. Rear edge meets the screen top.</td></tr>
 <tr><td>Light shelf</td><td>0&ndash;8&Prime;</td><td>~118&Prime;</td><td>Pinspot hangs under the shelf, aimed back and down at the ball.</td></tr>
 </tbody></table></div>
 </div></section>
@@ -191,7 +190,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <h3>Why that spot</h3>
 <ul>
 <li><b>Where the club goes high:</b> seen from the side, a driver goes highest in two places. In the backswing it points straight up about 2&ndash;2&frac12;&prime; behind the chest, away from the screen. In the follow-through it points up about 2&ndash;3&prime; in front, toward the screen. Near the top, the club is roughly 3&ndash;3&frac12;&prime; above the golfer's height.</li>
-<li><b>The projector and its baffles:</b> baffle 1 hangs at 4&Prime; inside the bay, down to 110&Prime;. With the chest at &minus;36&Prime;, the follow-through reaches about +3&Prime; at under about 100&Prime;, so it passes under and behind the baffle. At a 20&Prime; ball spot it would reach the baffle and projector zone.</li>
+<li><b>The projector:</b> its cage starts about 8&Prime; inside the bay, with the bottom at about 110&Prime;. With the chest at &minus;36&Prime;, the follow-through reaches about +3&Prime; at under about 100&Prime;, so it stops short of the cage. At a 20&Prime; ball spot it would reach the projector zone.</li>
 <li><b>The header:</b> the peak (about &plusmn;20&Prime; around the chest) lands between &minus;56&Prime; and &minus;16&Prime;, under the main room's 10&prime;+ ceiling and clear of the header beam. Where the follow-through passes under the header line, it's only about 100&Prime; high, which leaves roughly 12&Prime; of space.</li>
 </ul>
 <h3>Full driver swing under the 10&prime;+ main ceiling</h3>
@@ -206,7 +205,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <p class="note">These are estimates. Swing plane, arm length and how far you turn shift them by several inches. Only a swing test with your own clubs settles it.</p>
 <h3>What still matters</h3>
 <ul>
-<li><b>Don't move closer to the screen.</b> With the ball inside about 24&Prime;, the peak of the swing moves under the 112&Prime; header and the follow-through reaches the projector's baffles.</li>
+<li><b>Don't move closer to the screen.</b> With the ball inside about 24&Prime;, the peak of the swing moves under the 112&Prime; header and the follow-through reaches the projector.</li>
 <li><b>Moving farther back</b> (ball 30&ndash;42&Prime; out) is fine for clearance. It adds distance to the screen, which helps camera launch monitors. Re-aim the pinspot if you move.</li>
 <li><b>Above the hitting area,</b> keep ceiling lights, fans and the launch monitor's ceiling mount (if overhead) out of the zone 2&frac12;&prime; in front of and behind the chest.</li>
 </ul>
@@ -244,7 +243,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <ul>
 <li><b>Mount:</b> a universal ceiling mount with a 6&ndash;18&Prime; adjustable extension pole and a sloped-ceiling adapter that tilts at least 16&deg;. The ceiling falls 15.5&deg;, and the projector has to hang level. Screw it into a rafter or into blocking added between rafters, not into drywall alone.</li>
 <li><b>Menu:</b> set the projection mode to <i>Front&ndash;Ceiling</i>, the aspect to <i>4:3</i>, and turn on the low-latency game mode.</li>
-<li><b>Protection:</b> put a projector cage or hood around it with the lens window open, plus the two deep baffles on the golfer's side (next section).</li>
+<li><b>Protection:</b> put a projector cage or hood around it with the lens window open, with a padded face on the golfer's side. It hangs below the canopy, so the canopy doesn't protect it. Run the mount pole through a grommeted slit in the canopy.</li>
 <li><b>Fallback if the projector must stay on the shelf:</b> mount it upside down under the shelf and use the digital zoom/Smart Fit to shrink the picture about 14%. You lose about 14% of the resolution in each direction, and the picture top still sits close to the ceiling. Only worth it if you can't run power to the ceiling.</li>
 </ul>
 </div></section>
@@ -252,7 +251,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <section id="screen"><div class="w">
 <h2>Impact screen and frame</h2>
 <ul>
-<li><b>Size:</b> 4:3, about 10&prime; wide &times; 7.5&prime; tall (120&times;90&Prime; of picture). The frame can run about 4&Prime;&ndash;101&Prime; off the floor. The ceiling at the screen is 106.3&Prime;, which leaves room for the top baffle.</li>
+<li><b>Size:</b> 4:3, about 10&prime; wide &times; 7.5&prime; tall (120&times;90&Prime; of picture). The frame can run about 4&Prime;&ndash;101&Prime; off the floor. The ceiling at the screen is 106.3&Prime;, which leaves room for the canopy's rear edge to tie into the screen top.</li>
 <li><b>Gap:</b> 12&ndash;16&Prime; between the screen and the back wall, so the screen can give without the ball reaching the drywall.</li>
 <li><b>Mounting:</b> tension it with bungees or ball ties, not drum-tight. A tight screen sends balls back at the golfer. Attach the frame to the floor and the side walls, not to the sloped ceiling.</li>
 <li><b>Edges:</b> black side masking (the curtains) to soak up spill from the 16:9 bars. A foam bumper along the bottom stops rollers and kick-back.</li>
@@ -260,23 +259,33 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 </ul>
 </div></section>
 
-<section id="baffles"><div class="w">
-<h2>Ceiling baffles: five across, cleared for the beam</h2>
-<p>Hang each baffle from a cable that runs wall to wall, side to side, across the bay. Use turnbuckles at one end and eye-lags into studs. Use impact-rated vinyl or ballistic nylon. The two baffles behind the projector can be deep. The three in front must end above the beam.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Baffle</th><th>From old wall</th><th>Ceiling there</th><th>Bottom edge</th><th>Depth</th><th>Job</th></tr></thead><tbody>
-<tr><td>1</td><td>4&Prime;</td><td>132.9&Prime;</td><td>110&Prime;</td><td>~23&Prime;</td><td>Catches skied shots. Shields the projector body.</td></tr>
-<tr><td>2</td><td>8&Prime;</td><td>131.8&Prime;</td><td>110&Prime;</td><td>~22&Prime;</td><td>Second layer in front of the projector cage.</td></tr>
-<tr><td>3</td><td>45&Prime;</td><td>121.5&Prime;</td><td>113&Prime; (beam top 110.0&Prime;)</td><td>~8.5&Prime;</td><td>Protects the ceiling over the beam.</td></tr>
-<tr><td>4</td><td>75&Prime;</td><td>113.2&Prime;</td><td>106&Prime; (beam top 104.5&Prime;)</td><td>~7&Prime;</td><td>Protects the ceiling over the beam.</td></tr>
-<tr><td>5 (top cover)</td><td>97&ndash;100&Prime;</td><td>107&Prime;</td><td>meets screen top at 101&Prime;</td><td>angled</td><td>Closes the gap over the screen so balls can't go over.</td></tr>
+<section id="canopy"><div class="w">
+<h2>Ceiling canopy instead of baffles</h2>
+<p>One impact-fabric canopy covers the bay ceiling, from the opening to the top of the screen. It hangs flat on a light frame, slightly steeper than the ceiling. That keeps it 4&ndash;7&Prime; below the drywall so it can give when hit, and 2&ndash;7&Prime; above the projector beam everywhere.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>From old wall</th><th>Ceiling</th><th>Canopy</th><th>Space above canopy</th><th>Beam top</th><th>Margin over beam</th></tr></thead><tbody>
+<tr><td>2&Prime; (front edge)</td><td>133.4&Prime;</td><td>126.0&Prime;</td><td>7.4&Prime;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>15&Prime; (mount pole)</td><td>129.8&Prime;</td><td>122.9&Prime;</td><td>7.0&Prime;</td><td>&mdash;</td><td>projector top ~117&Prime;</td></tr>
+<tr><td>21&Prime; (lens)</td><td>128.2&Prime;</td><td>121.4&Prime;</td><td>6.8&Prime;</td><td>114.3&Prime;</td><td>7.1&Prime;</td></tr>
+<tr><td>50&Prime;</td><td>120.2&Prime;</td><td>114.4&Prime;</td><td>5.8&Prime;</td><td>109.1&Prime;</td><td>5.3&Prime;</td></tr>
+<tr><td>80&Prime;</td><td>111.9&Prime;</td><td>107.1&Prime;</td><td>4.8&Prime;</td><td>103.6&Prime;</td><td>3.5&Prime;</td></tr>
+<tr><td>99&Prime; (rear edge)</td><td>106.6&Prime;</td><td>102.5&Prime;</td><td>4.1&Prime;</td><td>100.2&Prime;</td><td>2.3&Prime;</td></tr>
 </tbody></table></div>
-<p class="note">Check with a string: run a taut string from the lens to the top edge of the screen. Each baffle's bottom edge must clear it by about 1&Prime;.</p>
+<h3>Canopy specs</h3>
+<ul>
+<li><b>Size:</b> main panel about 134&Prime; wide &times; 100&Prime; along the slope (about 11&prime;2&Prime; &times; 8&prime;4&Prime;). Add two side skirts, trapezoids about 97&Prime; long, 26&Prime; tall at the opening tapering to about 3&Prime; at the screen. They drop from the canopy edge to the curtain track at 100&Prime; and cover the exposed wall above the curtains.</li>
+<li><b>Fabric:</b> impact-rated golf enclosure fabric, the same type used for enclosure side panels, in black. Black soaks up projector spill and keeps light from bouncing back onto the screen. Ask for a flame-retardant rating (NFPA 701) since it hangs near the projector.</li>
+<li><b>Frame:</b> a perimeter of &frac34;&Prime; EMT conduit or Unistrut, hung from rafters on threaded rod cut to the heights above. Add one cross member at about 50&Prime; so the middle can't sag into the beam. Lace the fabric to the frame with bungee ball ties, snug but not drum-tight.</li>
+<li><b>Edges:</b> the front edge fastens to the old wall at about 126&Prime;, above the light shelf. The rear edge ties to the top of the screen frame and acts as the top cover over the screen. The sides tie to the frame and carry the skirts.</li>
+<li><b>Projector:</b> the mount pole passes through a grommeted slit at about 15&Prime;. The projector hangs below the canopy, so give it a hard cage with a padded face on the golfer's side. Keep its vents clear of the fabric.</li>
+<li><b>Sag check:</b> after lacing, run a taut string from the lens to the top edge of the screen. The canopy must clear it everywhere, including at the middle cross member. If it dips, shorten the rods there.</li>
+<li><b>Above the hitting area:</b> the main room's 10&prime;+ ceiling is rarely hit. Add a pad strip on the bottom edge of the header if you like.</li>
+</ul>
 </div></section>
 
 <section id="curtains"><div class="w">
 <h2>Trolley curtains</h2>
 <ul>
-<li><b>Side walls:</b> mount the tracks level on the walls at about 100&Prime;, running from the opening to the screen edge. That keeps the curtains a uniform 100&Prime; long and stops the trolleys sliding downhill. Pad the triangle of wall above the track near the opening (up to about 34&Prime; tall), or let baffles 1&ndash;2 cover it.</li>
+<li><b>Side walls:</b> mount the tracks level on the walls at about 100&Prime;, running from the opening to the screen edge. That keeps the curtains a uniform 100&Prime; long and stops the trolleys sliding downhill. Pad the triangle of wall above the track near the opening (up to about 34&Prime; tall), or have the canopy's side skirts cover it (Canopy section).</li>
 <li><b>Material:</b> balls come off the club at over 100 mph. Use impact-rated enclosure fabric or netting, or put a layer of impact netting behind decorative curtains. Black or dark gray soaks up projector spill.</li>
 <li><b>Stack:</b> pulled open, each curtain bunches 4&ndash;6&Prime; deep. Plan the screen width around that.</li>
 <li><b>Back wall:</b> drop this track. If you want to hide the screen, hang a straight track just in front of the screen face (about 97&Prime; from the old wall). The curtains stack at the sides while you play.</li>
@@ -317,7 +326,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 </tbody></table></div>
 <ul>
 <li><b>Circuit:</b> the total is under about 1,000 W, so one 15 A circuit carries it. A dedicated 20 A circuit gives headroom. Have a licensed electrician add the ceiling outlet at the projector and an outlet at the shelf.</li>
-<li><b>Video:</b> a fiber (active optical) HDMI cable, 18 Gbps or faster, long enough to reach from the PC to the projector along the ceiling. Usually 25&ndash;35&prime;. Run it in a raceway or behind the drywall before the baffles go up.</li>
+<li><b>Video:</b> a fiber (active optical) HDMI cable, 18 Gbps or faster, long enough to reach from the PC to the projector along the ceiling. Usually 25&ndash;35&prime;. Run it in a raceway or behind the drywall before the canopy goes up.</li>
 <li><b>Data:</b> wired Ethernet to the PC if you can. An active USB extension if the launch monitor connects by cable.</li>
 <li><b>Surge:</b> put a surge protector on the PC and projector.</li>
 <li><b>Software:</b> GSPro, E6 Connect, Awesome Golf or your launch monitor's own app. Check its current PC requirements before you buy a GPU.</li>
@@ -329,11 +338,11 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <h2>Build order</h2>
 <ol class="steps">
 <li><b>Measure the unknowns</b>Main-room ceiling height, open floor behind the opening, the opening's width, the floor step at the threshold, and the tallest player.</li>
-<li><b>Swing test</b>Tape the ball spot 30&Prime; outside the opening and the chest spot at 36&Prime;. Hang a string from 4&Prime; inside the bay down to 110&Prime; (where baffle 1 will end). Make slow driver swings with the tallest player, then half-speed swings, and adjust before drilling anything.</li>
-<li><b>Rough-in</b>Blocking in the ceiling for the projector mount and baffle cables. Ceiling and shelf outlets. HDMI and Ethernet runs.</li>
+<li><b>Swing test</b>Tape the ball spot 30&Prime; outside the opening and the chest spot at 36&Prime;. Hang a string from 8&Prime; inside the bay down to 110&Prime; (where the projector cage will end). Make slow driver swings with the tallest player, then half-speed swings, and adjust before drilling anything.</li>
+<li><b>Rough-in</b>Blocking in the ceiling for the projector mount and the canopy frame hangers. Ceiling and shelf outlets. HDMI and Ethernet runs.</li>
 <li><b>Hang the projector first</b>Lens 20.6&Prime; in, about 114&Prime; high, level. Project a 4:3 test pattern on the back wall and mark the picture's edges.</li>
 <li><b>Build the screen frame to the marks</b>Set it 12&Prime; off the back wall, then hang the screen loosely.</li>
-<li><b>Baffles</b>Run the cables, then check the three front baffles with the lens-to-screen-top string.</li>
+<li><b>Canopy</b>Hang the frame on threaded rod, lace on the fabric and tie the rear edge to the screen top. Check it against the lens-to-screen-top string.</li>
 <li><b>Curtain tracks</b>Level side tracks at about 100&Prime;, then pad the wall above them near the opening.</li>
 <li><b>Lighting</b>Aim the pinspot and flood at the mat, keeping both off the screen.</li>
 <li><b>Launch monitor and software</b>Place, calibrate and align the launch monitor to the target line, then fine-tune the picture.</li>
