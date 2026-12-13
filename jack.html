@@ -91,22 +91,47 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 <polygon points="312,118 160,580 200,580" fill="#ff7a1a" opacity=".14"/>
 <text x="250" y="96" font-size="14" fill="var(--ink)" text-anchor="end">shelf + pinspot</text>
 <!-- golfer (out of plane) -->
-<g stroke="var(--mute)" stroke-width="4" fill="none" stroke-linecap="round">
-<circle cx="156" cy="318" r="14"/><line x1="156" y1="332" x2="156" y2="420"/><line x1="156" y1="420" x2="142" y2="578"/><line x1="156" y1="420" x2="172" y2="578"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<!-- legs: trousers -->
+<path d="M140 432 L128 504 L122 568" fill="none" stroke="#2b3a4e" stroke-width="22"/>
+<path d="M172 432 L182 504 L188 568" fill="none" stroke="#2b3a4e" stroke-width="22"/>
+<!-- shoes -->
+<rect x="106" y="566" width="32" height="13" rx="6" fill="#f4f4f4" stroke="#2b3a4e" stroke-width="2"/>
+<rect x="174" y="566" width="30" height="13" rx="6" fill="#f4f4f4" stroke="#2b3a4e" stroke-width="2"/>
+<!-- belt + torso (polo) -->
+<path d="M130 368 Q156 354 184 360 L180 432 Q156 440 132 434 Z" fill="#4f7fb3"/>
+<rect x="131" y="428" width="50" height="8" rx="3" fill="#10223a"/>
+<!-- neck + head -->
+<rect x="148" y="342" width="12" height="16" rx="4" fill="#d9a77c"/>
+<ellipse cx="154" cy="330" rx="15" ry="17" fill="#d9a77c"/>
+<!-- cap -->
+<path d="M139 326 Q140 308 156 308 Q171 309 170 326 Z" fill="#10223a"/>
+<path d="M139 325 L128 329 L140 330 Z" fill="#10223a"/>
+<!-- arms -->
+<path d="M177 394 L169 458" fill="none" stroke="#d9a77c" stroke-width="11"/>
+<path d="M144 398 L163 458" fill="none" stroke="#c99a70" stroke-width="11"/>
+<path d="M181 364 L177 396" fill="none" stroke="#4f7fb3" stroke-width="17"/>
+<path d="M133 370 L144 400" fill="none" stroke="#4f7fb3" stroke-width="17"/>
+<!-- hands: glove on lead hand -->
+<ellipse cx="166" cy="464" rx="8" ry="10" fill="#ffffff" stroke="#2b3a4e" stroke-width="1.5"/>
+<!-- driver: shaft, grip, head -->
+<line x1="166" y1="458" x2="169" y2="567" stroke="#9aa6b4" stroke-width="3"/>
+<line x1="166" y1="452" x2="167" y2="478" stroke="#10223a" stroke-width="5"/>
+<path d="M157 566 Q157 558 168 559 L176 561 Q178 572 172 578 L160 578 Q156 576 157 566 Z" fill="#10223a"/>
 </g>
 <path d="M 24 200 Q 156 64 288 200 Z" fill="#ff7a1a" opacity=".18" stroke="#ff7a1a" stroke-width="2" stroke-dasharray="6 5"/>
 <text x="156" y="192" font-size="14" fill="var(--ink)" text-anchor="middle">driver high zone, 6&prime; player</text>
-<circle cx="180" cy="576" r="4" fill="var(--ink)"/>
-<line x1="180" y1="538" x2="300" y2="538" stroke="var(--ink)" stroke-width="1.5"/>
-<text x="240" y="532" font-size="14" fill="var(--ink)" text-anchor="middle">ball 30&Prime; out</text>
+<circle cx="181" cy="575" r="4" fill="#ffffff" stroke="var(--ink)" stroke-width="1.5"/>
+<line x1="181" y1="590" x2="300" y2="590" stroke="var(--ink)" stroke-width="1.5"/>
+<text x="240" y="606" font-size="14" fill="var(--ink)" text-anchor="middle">ball 30&Prime; out</text>
 <!-- dimensions -->
 <line x1="384" y1="596" x2="700" y2="596" stroke="var(--ink)" stroke-width="1.5"/>
 <text x="542" y="592" font-size="15" fill="var(--ink)" text-anchor="middle">throw 79&Prime;</text>
 <line x1="180" y1="560" x2="700" y2="560" stroke="var(--mute)" stroke-width="1" stroke-dasharray="4 4"/>
 <text x="500" y="554" font-size="15" fill="var(--mute)" text-anchor="middle">ball to screen 10&prime;10&Prime;</text>
-<text x="290" y="600" font-size="14" fill="var(--mute)" text-anchor="middle">old wall</text>
+<text x="270" y="60" font-size="14" fill="var(--mute)" text-anchor="end">old wall</text>
 </svg>
-<p class="note" style="margin:4px 8px">Side view, drawn to scale (1 px = &frac14;&Prime;). The golfer is drawn to the side of the ball, out of the plane of the drawing.</p>
+<p class="note" style="margin:4px 8px">Side view, drawn to scale (1 px = &frac14;&Prime;). The golfer (a 6&prime; righty, seen face-on) is drawn at address with a driver.</p>
 </div>
 </div></header>
 
